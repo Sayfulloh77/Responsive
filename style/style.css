@@ -1,0 +1,267 @@
+/*moslashuvchan design yani responsive web design*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+header {
+    background: silver;
+    position: sticky;
+    top: 0;
+}
+.nav__ul {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+.nav__ul .nav__ul__list {
+    width: 40%;
+    list-style: none;
+    padding: 20px;
+    justify-content: space-around;
+    display: flex;
+}
+
+.nav__ul .nav__brand {
+    
+}
+.nav__ul .nav__ul__list .nav__ul__list__item 
+.nav__ul__list__item--link {
+  text-decoration: none;
+  color: #000;
+}
+/*header section finish*/
+main {
+    background: silver;
+}
+.card__wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+main .container .card {
+    width: 500px;
+    height: 540px;
+    border: 1px solid silver;
+    background: #fff;
+}
+.card__image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+}
+.card__title, .card__description {
+    margin: 10px;
+}
+/*RWD Responsive web design*/
+
+@media only screen and (max-width: 992px) {
+ 
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+header {
+    background: rgb(68, 68, 134);
+}
+.nav__ul {
+    background: #8b2d2d;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 60px;
+}
+.nav__ul .nav__ul__list {
+    width: 40%;
+    list-style: none;
+    padding: 20px;
+    justify-content: space-around;
+    display: flex;
+}
+
+.nav__ul .nav__brand {
+    margin-left: 25px;
+    color: green;
+}
+.nav__ul .nav__ul__list .nav__ul__list__item 
+.nav__ul__list__item--link {
+  text-decoration: none;
+  color: #000;
+  display: none;
+}
+/*header section finish*/
+main {
+    background: rgb(126,126,126);
+}
+.card__wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .container .card {
+    width: 500px;
+    height: 540px;
+    border: 1px solid silver;
+    background: rgba(147,226,255);
+    margin: 15px;
+}
+.card__image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+}
+.card__title, .card__description {
+    margin: 10px;
+}
+}
+
+/*tablets and large screens */
+@media only screen and (max-width: 768px) {
+ 
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+header {
+    background: rgba(104,104,104);
+}
+.nav__ul {
+    background: #fff;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 60px;
+}
+.nav__ul .nav__ul__list {
+    width: 40%;
+    list-style: none;
+    padding: 20px;
+    justify-content: space-around;
+    display: flex;
+}
+
+.nav__ul .nav__brand {
+    margin-left: 25px;
+    color: green;
+}
+.nav__ul .nav__ul__list .nav__ul__list__item 
+.nav__ul__list__item--link {
+  text-decoration: none;
+  color: #000;
+  display: none;
+}
+/*header section finish*/
+main {
+    background: rgb(126,126,126);
+}
+.card__wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .container .card {
+    width: 400px;
+    height: 450px;
+    border: 1px solid silver;
+    background: rgba(147,226,255);
+    margin: 15px;
+}
+.card__image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+}
+.card__title, .card__description {
+    margin: 10px;
+}
+}
+
+/*query soroq*/
+/*small smartphones and small screen devices*/
+
+
+@media only screen and (max-width: 576px) {
+ 
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+header {
+    background: rgba(104,104,104);
+}
+.nav__ul {
+    background: rgba(0, 255, 106);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 60px;
+}
+.nav__ul .nav__ul__list {
+    width: 40%;
+    list-style: none;
+    padding: 20px;
+    justify-content: space-around;
+    display: flex;
+}
+
+.nav__ul .nav__brand {
+    margin-left: 25px;
+    color: #000;
+}
+.nav__ul .nav__ul__list .nav__ul__list__item 
+.nav__ul__list__item--link {
+  text-decoration: none;
+  color: #000;
+  display: none;
+}
+/*header section finish*/
+main {
+    background: rgb(126,126,126);
+}
+.card__wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .container .card {
+    width: 300px;
+    height: 340px;
+    border: 1px solid silver;
+    background: rgba(0, 255, 106);
+    border-radius: 8px;
+    margin: 15px;
+}
+.card__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+}
+.card__title, .card__description {
+    margin: 5px;
+}
+.card__title {
+    font-size: 24px;
+}
+.card__description  {
+    font-size: 12px;
+}
+}
+
+/*query soroq*/
+
